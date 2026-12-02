@@ -1,10 +1,10 @@
-# Episodic Crowds, Loyal Cores: replication materials
+# Re-anchoring the Cycle: replication materials
 
 Replication materials for:
 
-> Alamsyah, A. (2026). *Episodic crowds, loyal cores: Participant turnover in Indonesia's 2026 multi-crisis protest cycle on X* [Manuscript submitted for publication]. *Social Movement Studies*.
+> Alamsyah, A. (2026). *Re-anchoring the cycle: Rotating conversational centers in Indonesia's 2026 multi-crisis protest cycle on X* [Manuscript submitted for publication]. *Social Movement Studies*.
 
-The study traces 24,187 posts on X (20 October to 19 November 2026) across three protest waves and an interlude, and asks how much of the participating public carries over between waves, whether the accounts that anchor conversations persist, and whether participants stay with one issue.
+The study traces 24,187 posts on X (20 October to 19 November 2026) across three protest waves and an interlude, and asks whether posting accounts, conversational anchors and issue commitments carry over between waves, each tested against null models (activity-rhythm, stable-audience and issue-propensity nulls).
 
 ## What is in this repository
 
@@ -70,9 +70,11 @@ bash run_all.sh
 | 2 | `b2_rq1.py` | Table 1 (waves) and issue co-occurrence null models |
 | 3 | `b3_rq2.py` | Reply-network communities and assortativity |
 | 4 | `c1_episodic.py` | Continuity of participation, anchor turnover, issue switching (with permutation nulls) |
-| 5 | `c2_decay_figs.py` | Figures 1, 2, 3 and 5 |
+| 5 | `c2_decay_figs.py` | Figures 1, 3 and 5 |
 | 6 | `c3_validation.py` | Human validation statistics |
 | 7 | `c4_anchor_net.py` | Figure 4 (anchor networks by period) |
+| 8 | `d1_robust.py` | Rhythm null (RQ1), stable-audience and split-half benchmarks with top-k sensitivity (RQ2), propensity null and agenda-following test (RQ3), exclusions, out-of-sample curators |
+| 9 | `d2_fig2.py` | Figure 2 (observed continuity against null models) |
 
 Intermediate files (`work/`) contain handles and are excluded by `.gitignore`. Outputs regenerated from the raw data also contain handles; the files in `outputs/` here have been replaced with codes. Do not commit regenerated outputs without pseudonymising them first.
 

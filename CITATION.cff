@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite them as below."
-title: "Episodic Crowds, Loyal Cores: replication materials"
+title: "Re-anchoring the Cycle: replication materials"
 authors:
   - family-names: Alamsyah
     given-names: Andry
     affiliation: Telkom University
     orcid: "https://orcid.org/0000-0001-5106-7561"
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-02
 license: MIT
 doi: "10.5281/zenodo.24742523"
