@@ -1,0 +1,25 @@
+{
+ "n": 24187,
+ "trees": 7824,
+ "singleton": 5945,
+ "observed_multi": 1223,
+ "multi_share": 0.15631390593047034,
+ "null_global_mean": 1353.903,
+ "null_global_ci": [
+  1316.0,
+  1393.025
+ ],
+ "p_global": 0.0,
+ "null_day_mean": 1365.954,
+ "null_day_ci": [
+  1328.0,
+  1402.025
+ ],
+ "p_day": 0.0,
+ "post_multi_obs": 0.051473932277669825,
+ "post_multi_indep": 0.07634954602928384,
+ "multi_trees_with_multi_post": 1092,
+ "multi_trees_conversational_only": 131,
+ "main_multi_rate": 0.15284333558102944,
+ "reply_multi_rate": 0.0286249873340764
+}

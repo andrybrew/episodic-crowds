@@ -1,0 +1,68 @@
+{
+ "n": 300,
+ "full_label_kappa": [
+  0.962270478745703,
+  0.97
+ ],
+ "adjudicated": 11,
+ "coderA_equals_prelabel": 0.67,
+ "coderB_equals_prelabel": 0.6633333333333333,
+ "in_corpus": 285,
+ "per_category": [
+  {
+   "category": "Protest",
+   "coder_kappa": 0.964,
+   "coder_agree": 0.987,
+   "gold_pos": 74,
+   "lex_pos": 88,
+   "precision": 0.761,
+   "recall": 0.905,
+   "F1": 0.827,
+   "lex_gold_kappa": 0.759
+  },
+  {
+   "category": "Fires",
+   "coder_kappa": 0.964,
+   "coder_agree": 0.987,
+   "gold_pos": 75,
+   "lex_pos": 75,
+   "precision": 0.96,
+   "recall": 0.96,
+   "F1": 0.96,
+   "lex_gold_kappa": 0.946
+  },
+  {
+   "category": "Credential",
+   "coder_kappa": 0.984,
+   "coder_agree": 0.997,
+   "gold_pos": 35,
+   "lex_pos": 57,
+   "precision": 0.614,
+   "recall": 1.0,
+   "F1": 0.761,
+   "lex_gold_kappa": 0.718
+  },
+  {
+   "category": "Economy",
+   "coder_kappa": 1.0,
+   "coder_agree": 1.0,
+   "gold_pos": 42,
+   "lex_pos": 30,
+   "precision": 0.933,
+   "recall": 0.667,
+   "F1": 0.778,
+   "lex_gold_kappa": 0.747
+  },
+  {
+   "category": "MBG",
+   "coder_kappa": 1.0,
+   "coder_agree": 1.0,
+   "gold_pos": 52,
+   "lex_pos": 53,
+   "precision": 0.981,
+   "recall": 1.0,
+   "F1": 0.99,
+   "lex_gold_kappa": 0.988
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# raw data and intermediates contain post text and handles: never commit
+data/raw/
+work/
+*.pkl
+actors.json
+b0_log.json
+*salt*
+__pycache__/
+.DS_Store
