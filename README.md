@@ -86,7 +86,7 @@ Posts were collected with SocialX (socialx.id) through the official X API:
 
 ## Citation
 
-If you use these materials, please cite the article and this archive (see `CITATION.cff`). Archive DOI: `[ZENODO DOI]`.
+If you use these materials, please cite the article and this archive (see `CITATION.cff`). Archive DOI: [10.5281/zenodo.24742523](https://doi.org/10.5281/zenodo.24742523).
 
 ## Licence
 
