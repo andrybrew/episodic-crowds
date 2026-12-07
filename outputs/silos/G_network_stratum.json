@@ -1,0 +1,62 @@
+{
+ "lcc": 10159,
+ "ncom": 54,
+ "Q": 0.7516011754624332,
+ "stratum_in_lcc": 269,
+ "stratum_in_top8": 108,
+ "stratum_by_com": [
+  24,
+  2,
+  31,
+  19,
+  12,
+  2,
+  9,
+  9
+ ],
+ "stratum_bundlers": 97,
+ "cross_all": 0.11364025329454047,
+ "cross_stratum": 0.13177830940988836,
+ "communities": [
+  [
+   "Credential dispute",
+   0.8,
+   781
+  ],
+  [
+   "Street protest",
+   0.487,
+   731
+  ],
+  [
+   "Street protest",
+   0.559,
+   692
+  ],
+  [
+   "Credential dispute",
+   0.67,
+   639
+  ],
+  [
+   "Street protest",
+   0.745,
+   513
+  ],
+  [
+   "Credential dispute",
+   0.35,
+   423
+  ],
+  [
+   "Street protest",
+   0.556,
+   399
+  ],
+  [
+   "Street protest",
+   0.628,
+   338
+  ]
+ ]
+}

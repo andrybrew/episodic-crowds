@@ -1,0 +1,254 @@
+== f0_load
+/home/user/episodic-crowds/code/silos/f0_load.py:5: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  d['n']=d[I].sum(1)
+24187 13578 {'W1': 8507, 'W3': 8310, 'W2': 5683, 'Int': 1687}
+stratum100 size 315 top10 union 32
+orig issue-labelled 3767 multi 680
+       sum  count      mean
+s100                       
+False  407   2540  0.160236
+True   273   1227  0.222494
+       sum  count      mean
+s10                        
+False  572   3268  0.175031
+True   108    499  0.216433
+       posts  replies  withrep
+s100                          
+False    407      264       75
+True     273     1947      156 s100
+False    0.119403
+True     0.880597
+Name: replies, dtype: float64
+       posts  replies  withrep
+s10                           
+False    572     1144      166
+True     108     1067       65 s10
+False    0.517413
+True     0.482587
+Name: replies, dtype: float64
+              sum       mean  median  count
+multi s100                                 
+False False  1380   0.646976     0.0   2133
+      True   9767  10.237945     2.0    954
+True  False   264   0.648649     0.0    407
+      True   1947   7.131868     1.0    273
+multi bundles: authors 438 top10 share 0.4898236092265943 top1% share 0.3337856173677069 top20 0.6603346901854364
+single: authors 1767 top10 share 0.2551359110074459 top1% 0.330671929667175
+== f1_segregation
+obs (1223, 534) {'protest-fires': 414, 'protest-credential': 408, 'protest-economy': 325, 'protest-mbg': 109, 'fires-credential': 132, 'fires-economy': 280, 'fires-mbg': 133, 'credential-economy': 210, 'credential-mbg': 54, 'economy-mbg': 118}
+{
+ "all_obs": 1223,
+ "all_null": [
+  1367.8266666666666,
+  1327.475,
+  1404.525
+ ],
+ "conv_obs": 534,
+ "conv_null": [
+  975.6333333333333,
+  942.95,
+  1010.0
+ ],
+ "pairs": {
+  "protest-fires": [
+   414,
+   650.3833333333333,
+   -17.56135664038046
+  ],
+  "protest-credential": [
+   408,
+   708.3,
+   -21.41125446825873
+  ],
+  "protest-economy": [
+   325,
+   404.4033333333333,
+   -7.415563361353875
+  ],
+  "protest-mbg": [
+   109,
+   142.18,
+   -5.933115655474964
+  ],
+  "fires-credential": [
+   132,
+   488.9633333333333,
+   -29.20355549888433
+  ],
+  "fires-economy": [
+   280,
+   371.8666666666667,
+   -9.467827987433644
+  ],
+  "fires-mbg": [
+   133,
+   165.17,
+   -6.178041121139718
+  ],
+  "credential-economy": [
+   210,
+   340.9433333333333,
+   -14.48974199439388
+  ],
+  "credential-mbg": [
+   54,
+   115.55,
+   -9.585936705601641
+  ],
+  "economy-mbg": [
+   118,
+   141.57333333333332,
+   -4.985456750369827
+  ]
+ }
+}
+== f1b_null_comparison
+1566.9 1018.65
+fires-mbg 117.94 6.848094625514459
+economy-mbg 70.73 6.368445650235228
+fires-economy 303.02 9.830544237223085
+== f1c_replies_add
+conv trees single-issue opening 1297
+239 569.6366666666667 [544.475 594.   ]
+== f2_stratum_authorship
+--- out of sample (prior-period stratum) ---
+Int prior stratum size 100 bundles 56 by prior stratum 25 0.45 replies to bundles 325 to stratum bundles 208 0.64 active accts in period 1231 prior stratum active 32
+   single by stratum 0.20 replies share 0.27
+W2 prior stratum size 182 bundles 131 by prior stratum 37 0.28 replies to bundles 575 to stratum bundles 306 0.53 active accts in period 3684 prior stratum active 70
+   single by stratum 0.20 replies share 0.42
+W3 prior stratum size 248 bundles 306 by prior stratum 51 0.17 replies to bundles 316 to stratum bundles 180 0.57 active accts in period 5261 prior stratum active 115
+   single by stratum 0.13 replies share 0.52
+{'b': 493, 'bs': np.int64(113), 'r': np.int64(1216), 'rs': np.int64(694)}
+         n       one       two  anymulti
+s100                                    
+False   94  0.829787  0.170213  0.180851
+True   497  0.907445  0.092555  0.160966
+roots s100
+False     42
+True     108
+Name: conversation_root_id, dtype: int64
+== f2b_stratum_attention
+multi posts 493 stratum share posts 0.229 reply share 0.571 bundling rate stratum/non
+single posts 2377 stratum share posts 0.156 reply share 0.442 bundling rate stratum/non
+bundling rate: stratum 0.234 non 0.159
+bundle reply share CI [0.31049286 0.71309467]
+diff CI [-0.05046248  0.21447539  0.43965729]
+== f3_stratum_nulls
+obs from prior100 [5, 7, 7] 6.333333333333333 prior top10 staying [1, 2, 3]
+{
+ "volume": [
+  4.042,
+  3.0,
+  5.0
+ ],
+ "nomem": [
+  0.81,
+  0.0,
+  1.6666666666666667
+ ],
+ "stable": [
+  9.993333333333332,
+  10.0,
+  10.0
+ ],
+ "obs": 6.333333333333333
+}
+== f3b_stratum_pools
+50 5.333333333333333 3.585555555555555 [2.66666667 4.33333333]
+200 7.0 5.024444444444444 [4. 6.]
+== f4_network_position
+conv trees 1879 trees 7824
+/home/user/episodic-crowds/code/silos/f4_network_position.py:10: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  u=d.groupby('account_hash')[I].sum(); lab=u[u.sum(1)>0].idxmax(1)
+assort 0.36476733367170766
+stratum primary issue = community dominant (np.float64(0.6352459016393442), 244) all (np.float64(0.6663621831468372), 4379)
+communities hosting stratum 50
+== f4b_network_figure
+{
+ "lcc": 10159,
+ "ncom": 54,
+ "Q": 0.7516011754624332,
+ "stratum_in_lcc": 269,
+ "stratum_in_top8": 108,
+ "stratum_by_com": [
+  24,
+  2,
+  31,
+  19,
+  12,
+  2,
+  9,
+  9
+ ],
+ "stratum_bundlers": 97,
+ "cross_all": 0.11364025329454047,
+ "cross_stratum": 0.13177830940988836,
+ "communities": [
+  [
+   "Credential dispute",
+   0.8,
+   781
+  ],
+  [
+   "Street protest",
+   0.487,
+   731
+  ],
+  [
+   "Street protest",
+   0.559,
+   692
+  ],
+  [
+   "Credential dispute",
+   0.67,
+   639
+  ],
+  [
+   "Street protest",
+   0.745,
+   513
+  ],
+  [
+   "Credential dispute",
+   0.35,
+   423
+  ],
+  [
+   "Street protest",
+   0.556,
+   399
+  ],
+  [
+   "Street protest",
+   0.628,
+   338
+  ]
+ ]
+}
+== f5_uptake
+                    mean  size
+strat same_com                
+False False     0.000000     8
+      True      0.122449    49
+True  False     0.105691   123
+      True      0.088472   373
+all: same vs cross               mean  size
+same_com                
+False     0.099237   131
+True      0.092417   422
+replies naming one bundle issue, bundle includes silo issue: n 403 took silo issue 0.5856079404466501 expected uniform 0.4321339950372208
+day-share expectation 0.5856079404466501 0.6050394136720463
+== f5b_audience_lockin
+               n       out         nr      ncom
+strat multi                                    
+False False  185  0.113022   3.837838  1.372973
+      True    43  0.182347   3.000000  1.348837
+True  False  533  0.283573  16.251407  4.067542
+      True   154  0.267382  10.993506  3.207792
+authors with both 58 mean out single 0.28485964582855583 bundle 0.3119245420033607 diff 0.027064896174804835
+CI [-0.05294695  0.10779473]
+>=3 repliers authors 32 {False: 0.33428806435975933, True: 0.32096965674100414}
+B: n 489 took day-top issue 0.5930470347648262 uniform 0.4350374914792093 prop-to-day-share 0.7591752222888698
+== f6_figures
+ok

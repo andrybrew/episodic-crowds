@@ -80,6 +80,32 @@ Intermediate files (`work/`) contain handles and are excluded by `.gitignore`. O
 
 Random seeds are fixed in the scripts (`numpy` seed 7 for the null models, layout seed 3 for Figure 4). Results were produced with the package versions pinned in `requirements.txt`.
 
+## Second article: "Broadcast from the Silos" (Social Movement Studies submission)
+
+The same corpus is analysed in a second article on coalition framing and conversational leadership:
+
+> Alamsyah, A. (2026). *Broadcast from the silos: Persistent strata, rotating centers and the appearance of unity in Indonesia's 2026 multi-issue protest cycle on X* [Manuscript submitted for publication]. *Social Movement Studies*.
+
+Its analyses use only `data/post_ids.csv` (no raw data needed) and are reproduced with:
+
+```bash
+bash run_silos.sh
+```
+
+| Script (`code/silos/`) | What it computes | Output (`outputs/silos/`) |
+|---|---|---|
+| `f0_load.py` | Loads the corpus, ranks accounts by distinct repliers per period, defines the stratum (top 100 of a period) | intermediate files in `work/` |
+| `f1_segregation.py` | Multi-issue trees and issue pairs against the post-preserving same-day null | `seg.json` |
+| `f1b_null_comparison.py` | The same counts under a label-independent null (Supplementary Table S2) | printed |
+| `f1c_replies_add.py` | Replies adding an issue to single-issue conversational trees | `add.json` |
+| `f2_stratum_authorship.py`, `f2b_stratum_attention.py` | Out-of-sample stratum: share of bundles, share of replies to bundles and single-issue posts, bootstrap intervals | printed (`run_log.txt`) |
+| `f3_stratum_nulls.py`, `f3b_stratum_pools.py` | Top ten drawn from the earlier top 100 (50, 200) against activity, no-memory and stable-audience nulls | `strat.json` |
+| `f4_network_position.py`, `f4b_network_figure.py` | Louvain communities, issue assortativity, stratum position and cross-community ties; Figure 4 | `G_network_stratum.json`, `figures/Figure4_network_stratum.png` |
+| `f5_uptake.py`, `f5b_audience_lockin.py` | Uptake of bundle issues; within-author audience test; agenda-driven uptake | `mech.json`, `mech2.json` |
+| `f6_figures.py` | Figures 1 to 3 | `figures/` |
+
+Seeds are fixed in each script. `run_log.txt` holds the printed results of the last run.
+
 ## Data source
 
 Posts were collected with SocialX (socialx.id) through the official X API:
